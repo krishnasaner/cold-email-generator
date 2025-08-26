@@ -1,0 +1,11 @@
+Hi {first_name},
+
+Noticed {company} is tackling {pain_point}. I help teams like yours cut time-to-value with a lightweight Python workflow that automates the boring bits and leaves your team in control.
+
+Quick idea: in under a week we can prototype a solution for {company} that plugs into your current stack—no platform switch—so your {role} team can focus on impact, not glue code.
+
+Would a 15‑minute chat this week be crazy? If yes, I can share a 1‑pager tailored to {company}.
+
+Cheers,
+Your Name
+www.yoursite.com
